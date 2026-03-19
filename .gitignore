@@ -1,0 +1,77 @@
+# ===========================
+# Node.js (CMS_Pet_Shop & pet_shop_React)
+# ===========================
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+**/.cache/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===========================
+# Java / Maven (pet_shop_nhom20)
+# ===========================
+**/target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+**/out/
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
+
+# ===========================
+# Environment & Secrets
+# ===========================
+**/.env
+**/.env.*
+!**/.env.example
+pet_shop_nhom20/src/main/resources/application.properties
+
+# ===========================
+# IDE & Editor
+# ===========================
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+
+# VS Code
+.vscode/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
